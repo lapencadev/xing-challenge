@@ -1,0 +1,59 @@
+[
+  {
+    "id": "notification-service",
+    "httpRequest": {
+      "secure": false,
+      "keepAlive": true,
+      "method": "GET",
+      "path": "/notification-service/roomUpdated",
+      "queryStringParameters": {
+        "name": [".+"]
+      }
+    },
+    "httpResponse": {
+      "body": {
+        "type": "JSON",
+        "json": "{\n  \"success\": true\n}"
+      },
+      "headers": [
+        {
+          "name": "Content-Type",
+          "values": [
+            "application/json"
+          ]
+        }
+      ],
+      "statusCode": 200,
+      "reasonPhrase": "OK"
+    }
+  },
+  {
+    "id": "observability-service",
+    "httpRequest": {
+      "secure": false,
+      "keepAlive": true,
+      "method": "GET",
+      "path": "/observability-service/seatReserved",
+      "queryStringParameters": {
+        "roomName": [".+"],
+        "seat": ["\\d+"]
+      }
+    },
+    "httpResponse": {
+      "body": {
+        "type": "JSON",
+        "json": "{\n  \"success\": true\n}"
+      },
+      "headers": [
+        {
+          "name": "Content-Type",
+          "values": [
+            "application/json"
+          ]
+        }
+      ],
+      "statusCode": 200,
+      "reasonPhrase": "OK"
+    }
+  }
+]

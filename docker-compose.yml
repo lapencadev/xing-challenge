@@ -1,0 +1,14 @@
+services:
+  mongo:
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+  mockserver:
+    image: mockserver/mockserver
+    command: -serverPort 8888
+    ports:
+      - "8888:8888"
+    environment:
+      MOCKSERVER_INITIALIZATION_JSON_PATH: /config/initializerJson.json
+    volumes:
+      - "./docker/mockserver:/config"
