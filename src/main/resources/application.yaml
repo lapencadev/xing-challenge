@@ -1,3 +1,7 @@
 spring:
   application:
     name: reservation-service
+
+external:
+  notification-service-url: http://localhost:8888/notification-service
+  observability-service-url: http://localhost:8888/observability-service
