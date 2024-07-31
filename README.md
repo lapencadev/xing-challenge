@@ -10,11 +10,11 @@ The service uses [layered architecture](https://martinfowler.com/bliki/Presentat
 
 Your task is to review the open PR as if you were to approve it for deployment to a production environment. We expect you to do the review in github with comments on the PR, and then we'll discuss your review during the technical interview.
 
-We are looking for your opinions on the following topics:
+We are looking for your opinion on the following topics:
 
-- Does the new code follow the architecture of the existing codebase
-- use spring boot and java 21 best practices
-- have sufficient testing
-- implement the business requirements correctly
+- Does the new code follow the architecture of the existing codebase?
+- Does the code use Spring Boot 3 and Java 21 best practices?
+- Is there sufficient testing?
+- Does the PR implement the business requirements correctly?
 
 Good luck!
