@@ -18,3 +18,9 @@ We are looking for your opinion on the following topics:
 - Does the PR implement the business requirements correctly?
 
 Good luck!
+
+## local / test dependencies
+
+- java 21
+- maven
+- docker / docker-compose
